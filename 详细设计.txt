@@ -1,0 +1,4 @@
+教学工作量管理系统 - 详细设计
+
+1 数据库表：teacher、workload、audit_record、department。
+2 核心流程：教师提交申报→院系审核→汇总统计→导出报表。
